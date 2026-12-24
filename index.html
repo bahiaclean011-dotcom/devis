@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<title>Bahia Clean · Devis (prototype)</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" aria-label="Navigation principale">
+    <img class="logo" src="logo.svg" alt="Bahia Clean" width="132" height="50">
+    <div class="prod">Devis &amp; tarification</div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <div class="rolebox">
+        <div class="lbl" id="role-lbl">Voir l’application en tant que</div>
+        <div class="roles" id="roles" role="group" aria-labelledby="role-lbl"></div>
+      </div>
+      <div class="demo-note"><b>Prototype.</b> Clients, devis, tarifs et coûts sont des données de démonstration.<br><button class="linkbtn" id="reset">Réinitialiser la démo</button></div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="bar">
+      <div class="bar-in">
+        <img class="mlogo" src="logo.svg" alt="Bahia Clean" width="96" height="36">
+        <div><div class="crumb" id="crumb"></div><h1 id="title">Tableau de bord</h1></div>
+        <div class="bar-right">
+          <span class="demo-badge">Données de démonstration</span>
+          <label class="sr" for="rolesel">Rôle</label>
+          <select class="rolesel" id="rolesel"></select>
+        </div>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Navigation"></nav>
+</div>
+<div id="modal-root"></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+<script src="wizard.js"></script>
+<script src="admin.js"></script>
+<script>BC_APP.start();</script>
+</body>
+</html>
